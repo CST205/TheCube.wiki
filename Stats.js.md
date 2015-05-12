@@ -1,0 +1,1 @@
+Creates the renderer for the cube.
