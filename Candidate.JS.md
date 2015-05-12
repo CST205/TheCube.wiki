@@ -1,0 +1,2 @@
+
+This file is an attempt at getting a BPM working with our project. It was based on a project [here](https://github.com/JMPerez/beats-audio-api). It needed heavy modifications to work with our program. Currently running into issues with integration, though.  
